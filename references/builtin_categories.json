@@ -1,0 +1,94 @@
+{
+  "categories": [
+    {
+      "name": "food",
+      "definition": "为了即时食用或饮用而发生的餐饮消费。",
+      "parent_category": "",
+      "examples": ["今天早上买咖啡 25", "午饭吃拉面 38", "刚买了杯奶茶 18.5", "外卖配送费 3.5", "茶餐厅下午茶 42"]
+    },
+    {
+      "name": "transport",
+      "definition": "为了移动、通勤、出行而发生的交通费用。",
+      "parent_category": "",
+      "examples": ["刚刚打车回家 24.8", "地铁 3", "公交车 2", "共享单车 4", "停车费 12"]
+    },
+    {
+      "name": "housing",
+      "definition": "与居住空间本身相关的固定成本。",
+      "parent_category": "",
+      "examples": ["本月房租 5000", "房贷还款 8600", "物业管理费 320"]
+    },
+    {
+      "name": "utilities",
+      "definition": "维持日常生活基础运行的账单和充值。",
+      "parent_category": "",
+      "examples": ["手机话费充值 40", "电费 64", "网费 120", "电话充值 80"]
+    },
+    {
+      "name": "shopping",
+      "definition": "以购买和持有商品为主要目的的消费。",
+      "parent_category": "",
+      "examples": ["超市买菜 34.6", "买文具 11.6", "商场买衣服 399", "给猫买粮 88", "买纸巾和日用品 39.5"]
+    },
+    {
+      "name": "health",
+      "definition": "与医疗、药品、体检、运动健康直接相关的消费。",
+      "parent_category": "",
+      "examples": ["药房买药 76", "医院挂号 35", "健身房月卡 45", "宠物医院 240"]
+    },
+    {
+      "name": "entertainment",
+      "definition": "以娱乐、消遣、休闲体验为主要目的的消费。",
+      "parent_category": "",
+      "examples": ["电影票 98", "影院买爆米花 36", "游戏充值 20"]
+    },
+    {
+      "name": "travel",
+      "definition": "与跨城市、跨地区出行和旅行活动直接相关的消费。",
+      "parent_category": "",
+      "examples": ["机票 1350", "酒店订金 520", "旅游的时候吃饭花了 86"]
+    },
+    {
+      "name": "education",
+      "definition": "以学习、知识获取、培训和考试为主要目的的消费。",
+      "parent_category": "",
+      "examples": ["买了本书 22.5", "线上课程 49", "培训班报名费 899"]
+    },
+    {
+      "name": "software",
+      "definition": "以软件、数字工具或在线服务使用权为主要目的的消费。",
+      "parent_category": "",
+      "examples": ["云盘会员 9.99", "开发工具订阅 20", "笔记软件会员 30"]
+    },
+    {
+      "name": "salary",
+      "definition": "工资、奖金、报销款等劳动报酬类收入。",
+      "parent_category": "",
+      "examples": ["工资到账 12000", "项目奖金 3000"]
+    },
+    {
+      "name": "investment",
+      "definition": "投资、理财、股息、基金赎回等资产增减相关交易。",
+      "parent_category": "",
+      "examples": ["买基金 2000", "股息到账 120"]
+    },
+    {
+      "name": "transfer",
+      "definition": "账户之间或人与人之间的资金划转，不代表真实消费或收入。",
+      "parent_category": "",
+      "examples": ["转到储蓄账户 1000", "给家里转账 800"]
+    },
+    {
+      "name": "gift",
+      "definition": "为了赠送、红包、人情往来而发生的支出。",
+      "parent_category": "",
+      "examples": ["给朋友买礼物 180", "发红包 200"]
+    },
+    {
+      "name": "other",
+      "definition": "无法可靠归入任何其他类别的交易。",
+      "parent_category": "",
+      "examples": ["一笔无法识别用途的临时支付"]
+    }
+  ]
+}

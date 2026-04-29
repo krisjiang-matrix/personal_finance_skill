@@ -1,0 +1,53 @@
+{
+  "profile_file": {
+    "path": "profile.json",
+    "format": "json",
+    "fields": {
+      "monthly_income": "number|null",
+      "monthly_budget": "number|null",
+      "goal": "string",
+      "default_currency": "3-letter uppercase currency code",
+      "sex": "string",
+      "age": "string",
+      "timezone": "IANA timezone string",
+      "nightly_summary_time": "HH:MM local time",
+      "large_expense_ratio": "number",
+      "single_expense_alert_threshold": "number",
+      "created_at": "local ISO 8601 timestamp with timezone offset",
+      "updated_at": "local ISO 8601 timestamp with timezone offset"
+    }
+  },
+  "tables": {
+    "transactions": {
+      "primary_key": "id",
+      "columns": {
+        "id": "text",
+        "type": "income|expense",
+        "amount": "positive real",
+        "currency": "3-letter uppercase currency code",
+        "date": "local date YYYY-MM-DD",
+        "merchant": "text",
+        "category": "built-in or custom category name",
+        "payment_method": "text",
+        "notes": "text",
+        "location": "text",
+        "counterparty": "text",
+        "created_at": "local ISO 8601 timestamp with timezone offset",
+        "source_text": "text",
+        "status": "draft|confirmed|saved|deleted|corrected|pending|cancelled"
+      },
+      "default_order": "ORDER BY date DESC, created_at DESC"
+    },
+    "categories": {
+      "primary_key": "name",
+      "columns": {
+        "name": "text",
+        "definition": "text",
+        "parent_category": "text",
+        "examples": "text",
+        "created_at": "local ISO 8601 timestamp with timezone offset"
+      },
+      "default_order": "ORDER BY name ASC"
+    }
+  }
+}
